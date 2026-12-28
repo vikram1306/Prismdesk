@@ -1,0 +1,416 @@
+{
+  "images": {
+    "img_9e2b7d694f": {
+      "id": "img_9e2b7d694f",
+      "title": "High-Fashion Editorial Portrait",
+      "original_filename": "studio_fashion_portrait.jpg",
+      "created_at": "2026-11-05T16:10:09Z",
+      "updated_at": "2026-11-05T16:14:05Z",
+      "width": 1080,
+      "height": 1350,
+      "caption": "An elegant, striking studio fashion portrait of a young woman with natural makeup, subtle freckles, and warm rim lighting against a neutral slate backdrop.",
+      "tags": [
+        "portrait",
+        "fashion",
+        "editorial",
+        "studio",
+        "woman",
+        "lighting",
+        "aesthetic",
+        "model",
+        "beauty",
+        "sharp"
+      ],
+      "objects": [
+        "fashion model",
+        "linen blouse",
+        "earrings",
+        "studio backdrop",
+        "softbox lighting"
+      ],
+      "dominant_colors": [
+        "Warm Amber",
+        "Charcoal Slate",
+        "Porcelain Ivory",
+        "Soft Terracotta"
+      ],
+      "embedding": null,
+      "current_version_id": "img_9e2b7d694f_v8",
+      "versions": [
+        {
+          "version_id": "img_9e2b7d694f_v0",
+          "version_number": 0,
+          "parent_version_id": null,
+          "image_path": "data\\images\\originals\\img_9e2b7d694f_v0.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v0_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "original",
+          "prompt": "Original Image",
+          "model_used": "camera/upload",
+          "notes": "Original image 1080x1350"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v1",
+          "version_number": 1,
+          "parent_version_id": "img_9e2b7d694f_v0",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v1.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v1_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "preset",
+          "prompt": "High-contrast fine-art noir black and white transformation",
+          "model_used": "Smart Vision Engine (noir_monochrome)",
+          "notes": "Sample visual transformation (noir_monochrome)"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v2",
+          "version_number": 2,
+          "parent_version_id": "img_9e2b7d694f_v1",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v2.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v2_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:41Z",
+          "edit_type": "preset",
+          "prompt": "Ethereal Watercolor",
+          "model_used": "Smart Engine (Ethereal Watercolor)",
+          "notes": "Preset Ethereal Watercolor: Expressive handmade watercolor and ink fine-art illustration. Soft pigment bleed"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v3",
+          "version_number": 3,
+          "parent_version_id": "img_9e2b7d694f_v2",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v3.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v3_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:43Z",
+          "edit_type": "preset",
+          "prompt": "Ethereal Watercolor",
+          "model_used": "Smart Engine (Ethereal Watercolor)",
+          "notes": "Preset Ethereal Watercolor: Expressive handmade watercolor and ink fine-art illustration. Soft pigment bleed"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v4",
+          "version_number": 4,
+          "parent_version_id": "img_9e2b7d694f_v3",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v4.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v4_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:46Z",
+          "edit_type": "preset",
+          "prompt": "Ethereal Watercolor",
+          "model_used": "Smart Engine (Ethereal Watercolor)",
+          "notes": "Preset Ethereal Watercolor: Expressive handmade watercolor and ink fine-art illustration. Soft pigment bleed"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v5",
+          "version_number": 5,
+          "parent_version_id": "img_9e2b7d694f_v4",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v5.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v5_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:50Z",
+          "edit_type": "custom_prompt",
+          "prompt": "change colors and lighting to warm cinematic sunset golden hour",
+          "model_used": "Smart Neural Vision Engine (Local)",
+          "notes": "Category: Color/Lighting"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v6",
+          "version_number": 6,
+          "parent_version_id": "img_9e2b7d694f_v5",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v6.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v6_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:53Z",
+          "edit_type": "custom_prompt",
+          "prompt": "add lush green autumn trees in the background",
+          "model_used": "Smart Neural Vision Engine (Local)",
+          "notes": "Category: Object Insertion"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v7",
+          "version_number": 7,
+          "parent_version_id": "img_9e2b7d694f_v6",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v7.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v7_thumb.jpg",
+          "timestamp": "2026-11-05T16:13:56Z",
+          "edit_type": "custom_prompt",
+          "prompt": "apply cyberpunk neon lighting with electric cyan and magenta reflections",
+          "model_used": "Smart Neural Vision Engine (Local)",
+          "notes": "Category: Color/Lighting"
+        },
+        {
+          "version_id": "img_9e2b7d694f_v8",
+          "version_number": 8,
+          "parent_version_id": "img_9e2b7d694f_v7",
+          "image_path": "data\\images\\versions\\img_9e2b7d694f_v8.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_9e2b7d694f_v8_thumb.jpg",
+          "timestamp": "2026-11-05T16:14:05Z",
+          "edit_type": "custom_prompt",
+          "prompt": "remove hair \n",
+          "model_used": "Smart Neural Vision Engine (Local)",
+          "notes": "Category: Object Removal"
+        }
+      ]
+    },
+    "img_5180281ddf": {
+      "id": "img_5180281ddf",
+      "title": "Cyberpunk Tokyo Night Rain",
+      "original_filename": "cyberpunk_neon_city.jpg",
+      "created_at": "2026-11-05T16:10:09Z",
+      "updated_at": "2026-11-05T16:10:09Z",
+      "width": 1080,
+      "height": 1351,
+      "caption": "A futuristic neon-drenched metropolis street at night with glowing electric cyan and magenta signs reflecting across rain-slick asphalt pavements.",
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "tokyo",
+        "city",
+        "night",
+        "street",
+        "reflections",
+        "rain",
+        "futuristic",
+        "sci-fi"
+      ],
+      "objects": [
+        "neon signs",
+        "skyscrapers",
+        "wet street",
+        "crosswalk",
+        "street lights",
+        "pedestrians"
+      ],
+      "dominant_colors": [
+        "Electric Cyan",
+        "Neon Magenta",
+        "Deep Midnight Blue",
+        "Obsidian Black"
+      ],
+      "embedding": null,
+      "current_version_id": "img_5180281ddf_v1",
+      "versions": [
+        {
+          "version_id": "img_5180281ddf_v0",
+          "version_number": 0,
+          "parent_version_id": null,
+          "image_path": "data\\images\\originals\\img_5180281ddf_v0.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_5180281ddf_v0_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "original",
+          "prompt": "Original Image",
+          "model_used": "camera/upload",
+          "notes": "Original image 1080x1351"
+        },
+        {
+          "version_id": "img_5180281ddf_v1",
+          "version_number": 1,
+          "parent_version_id": "img_5180281ddf_v0",
+          "image_path": "data\\images\\versions\\img_5180281ddf_v1.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_5180281ddf_v1_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "preset",
+          "prompt": "Amplify cyberpunk neon reflections and atmospheric glow",
+          "model_used": "Smart Vision Engine (cyberpunk_neon)",
+          "notes": "Sample visual transformation (cyberpunk_neon)"
+        }
+      ]
+    },
+    "img_07d048fe50": {
+      "id": "img_07d048fe50",
+      "title": "Alpine Lake Golden Hour Reflection",
+      "original_filename": "alpine_mountain_sunset.jpg",
+      "created_at": "2026-11-05T16:10:09Z",
+      "updated_at": "2026-12-28T21:25:34Z",
+      "width": 1080,
+      "height": 721,
+      "caption": "A majestic alpine mountain range bathed in radiant 2800K golden hour sunlight, with dramatic rugged peaks perfectly mirrored in a crystal-clear mountain lake.",
+      "tags": [
+        "mountain",
+        "sunset",
+        "golden hour",
+        "lake",
+        "reflection",
+        "nature",
+        "landscape",
+        "alpine",
+        "trees",
+        "wilderness"
+      ],
+      "objects": [
+        "mountain peaks",
+        "alpine lake",
+        "pine forest",
+        "golden sunlight",
+        "cloud formations"
+      ],
+      "dominant_colors": [
+        "Golden Orange",
+        "Deep Emerald",
+        "Cobalt Blue",
+        "Granite Gray"
+      ],
+      "embedding": null,
+      "current_version_id": "img_07d048fe50_v2",
+      "versions": [
+        {
+          "version_id": "img_07d048fe50_v0",
+          "version_number": 0,
+          "parent_version_id": null,
+          "image_path": "data\\images\\originals\\img_07d048fe50_v0.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_07d048fe50_v0_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "original",
+          "prompt": "Original Image",
+          "model_used": "camera/upload",
+          "notes": "Original image 1080x721"
+        },
+        {
+          "version_id": "img_07d048fe50_v1",
+          "version_number": 1,
+          "parent_version_id": "img_07d048fe50_v0",
+          "image_path": "data\\images\\versions\\img_07d048fe50_v1.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_07d048fe50_v1_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "preset",
+          "prompt": "Intensify golden hour warmth and radiant sunset highlights",
+          "model_used": "Smart Vision Engine (golden_hour)",
+          "notes": "Sample visual transformation (golden_hour)"
+        },
+        {
+          "version_id": "img_07d048fe50_v2",
+          "version_number": 2,
+          "parent_version_id": "img_07d048fe50_v1",
+          "image_path": "data/images/versions/img_07d048fe50_v2.jpg",
+          "thumbnail_path": "data/images/thumbnails/img_07d048fe50_v2_thumb.jpg",
+          "timestamp": "2026-12-28T21:25:34Z",
+          "edit_type": "custom_prompt",
+          "prompt": "Shift the lighting to a warm cinematic sunset.",
+          "model_used": "Smart Neural Vision Engine (Local)",
+          "notes": "Category: Color/Lighting"
+        }
+      ]
+    },
+    "img_2a6f5b816e": {
+      "id": "img_2a6f5b816e",
+      "title": "Golden Retriever Adventure in Meadow",
+      "original_filename": "playful_dog_nature.jpg",
+      "created_at": "2026-11-05T16:10:09Z",
+      "updated_at": "2026-11-05T16:10:18Z",
+      "width": 1080,
+      "height": 721,
+      "caption": "A joyful golden retriever sitting alert in a sun-dappled wild grass meadow, with soft afternoon sunlight illuminating its golden fur and a blurred forest background.",
+      "tags": [
+        "dog",
+        "golden retriever",
+        "pet",
+        "animal",
+        "meadow",
+        "grass",
+        "happy",
+        "sunlight",
+        "outdoor",
+        "canine"
+      ],
+      "objects": [
+        "golden retriever",
+        "collar",
+        "wild meadow grass",
+        "forest trees",
+        "sun flare"
+      ],
+      "dominant_colors": [
+        "Warm Gold",
+        "Meadow Green",
+        "Sunlight Yellow",
+        "Earthy Brown"
+      ],
+      "embedding": null,
+      "current_version_id": "img_2a6f5b816e_v0",
+      "versions": [
+        {
+          "version_id": "img_2a6f5b816e_v0",
+          "version_number": 0,
+          "parent_version_id": null,
+          "image_path": "data\\images\\originals\\img_2a6f5b816e_v0.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_2a6f5b816e_v0_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:09Z",
+          "edit_type": "original",
+          "prompt": "Original Image",
+          "model_used": "camera/upload",
+          "notes": "Original image 1080x721"
+        },
+        {
+          "version_id": "img_2a6f5b816e_v1",
+          "version_number": 1,
+          "parent_version_id": "img_2a6f5b816e_v0",
+          "image_path": "data\\images\\versions\\img_2a6f5b816e_v1.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_2a6f5b816e_v1_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:10Z",
+          "edit_type": "preset",
+          "prompt": "Convert to delicate fluid watercolor artwork",
+          "model_used": "Smart Vision Engine (watercolor_art)",
+          "notes": "Sample visual transformation (watercolor_art)"
+        }
+      ]
+    },
+    "img_b1e28df383": {
+      "id": "img_b1e28df383",
+      "title": "Architectural Creator Workspace",
+      "original_filename": "minimalist_coffee_workspace.jpg",
+      "created_at": "2026-11-05T16:10:10Z",
+      "updated_at": "2026-11-05T16:10:10Z",
+      "width": 1080,
+      "height": 719,
+      "caption": "A minimalist aesthetic desk setup featuring a MacBook, an artisanal ceramic coffee mug, wireless mouse, and a notebook on a clean oak wood surface with natural morning daylight.",
+      "tags": [
+        "workspace",
+        "minimalist",
+        "coffee",
+        "laptop",
+        "desk",
+        "technology",
+        "aesthetic",
+        "clean",
+        "office",
+        "productivity"
+      ],
+      "objects": [
+        "laptop",
+        "ceramic coffee mug",
+        "notebook",
+        "wireless mouse",
+        "wooden desk"
+      ],
+      "dominant_colors": [
+        "Natural Oak",
+        "Espresso Brown",
+        "Clean White",
+        "Matte Gray"
+      ],
+      "embedding": null,
+      "current_version_id": "img_b1e28df383_v1",
+      "versions": [
+        {
+          "version_id": "img_b1e28df383_v0",
+          "version_number": 0,
+          "parent_version_id": null,
+          "image_path": "data\\images\\originals\\img_b1e28df383_v0.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_b1e28df383_v0_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:10Z",
+          "edit_type": "original",
+          "prompt": "Original Image",
+          "model_used": "camera/upload",
+          "notes": "Original image 1080x719"
+        },
+        {
+          "version_id": "img_b1e28df383_v1",
+          "version_number": 1,
+          "parent_version_id": "img_b1e28df383_v0",
+          "image_path": "data\\images\\versions\\img_b1e28df383_v1.jpg",
+          "thumbnail_path": "data\\images\\thumbnails\\img_b1e28df383_v1_thumb.jpg",
+          "timestamp": "2026-11-05T16:10:10Z",
+          "edit_type": "preset",
+          "prompt": "Apply vintage 1970s analog 35mm film grading",
+          "model_used": "Smart Vision Engine (vintage_film)",
+          "notes": "Sample visual transformation (vintage_film)"
+        }
+      ]
+    }
+  }
+}
