@@ -32,10 +32,10 @@ Open [http://127.0.0.1:8501](http://127.0.0.1:8501). Press Ctrl+C in the server 
 
 The local engine works without credentials. External providers are optional. Keep keys and private uploads out of commits. See [the prompt guide](docs/API_AND_PROMPTS.md).
 
-## Streamlit Community Cloud
+
 
 Choose branch `main`, entry point `cloud.py` and Python 3.12. This entry point uses local processing and a fresh temporary library per browser session. Download edits before closing. Run app.py locally for persistent storage.
 
 ---
 
-Based on [aarushbansal01-beep/folioframe-showcase](https://github.com/aarushbansal01-beep/folioframe-showcase), which builds on [Nova AI Studio](https://github.com/Dev-007-Dev/nova-ai-studio).
+
